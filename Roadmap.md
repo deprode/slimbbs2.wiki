@@ -1,6 +1,6 @@
 v0.6.x?
 - Flowを使う
-- デザインの微修正（コメントフォーム、リンク下線、:hover対応、img alt）
+- [デザインの微修正 · Issue #18 · deprode/slimbbs2](https://github.com/deprode/slimbbs2/issues/18)
 - リファクタリング
 - プロフィール画像をS3に保存
 - スレッド初期化する前に最初のスレッドを表示
