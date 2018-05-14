@@ -1,10 +1,3 @@
-v0.6.x?
-- Flowを使う
-- [デザインの微修正 · Issue #18 · deprode/slimbbs2](https://github.com/deprode/slimbbs2/issues/18)
-- リファクタリング
-- プロフィール画像をS3に保存
-- スレッド初期化する前に最初のスレッドを表示
-
 v0.7?
 - 管理画面の追加
   - マイページに管理者ページへのリンク
@@ -31,8 +24,10 @@ v0.7?
 　　　　- 一部のテストデータをランダムにする
 - テーブルにインデックスを追加
 - S3を開発用と本番用で分ける
+- 条件文のわかりづらい箇所をリファクタリング
 
 検討中
+- npm run js:buildをHerokuでプレビルドする
 - コメントのMarkdown→HTML変換（linkも自動でリンク）
 - PostgreSQL(Heroku)にする
 - PHPDoc
